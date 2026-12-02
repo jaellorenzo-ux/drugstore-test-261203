@@ -31,6 +31,7 @@ jobs:
           tar -xzf site.tar.gz -C public
           tar -xzf drugstore-test-261203-update-1.tar.gz -C public
           tar -xzf drugstore-test-261203-update-2.tar.gz -C public
+          tar -xzf drugstore-test-261203-update-3.tar.gz -C public
           test -f public/index.html
           test -f public/assets/figma/prototype-v18/toothpaste-product-1.png
       - name: Configure Pages
